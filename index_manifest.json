@@ -1,0 +1,76 @@
+{
+  "files": {
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\.ipynb_checkpoints\\Mammogram Model ConvNext-checkpoint.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1780853364.221771,
+      "size_bytes": 1835622,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\.ipynb_checkpoints\\Mammogram Model ConvNext-checkpoint.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\Mammogram Model ConvNext.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1780853364.221771,
+      "size_bytes": 1835622,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\Mammogram Model ConvNext.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\ncomms15461.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1781528896.4871347,
+      "size_bytes": 756408,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\ncomms15461.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\participant-weekly-report-template.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1780922414.2333317,
+      "size_bytes": 127233,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\participant-weekly-report-template.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\s41598-019-53824-9.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1781528874.917667,
+      "size_bytes": 1635853,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\s41598-019-53824-9.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\s41598-020-73168-z.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1781528889.3956952,
+      "size_bytes": 2964080,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\s41598-020-73168-z.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\s41598-021-93341-2-1.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1781528847.5559053,
+      "size_bytes": 2759640,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\s41598-021-93341-2-1.pdf"
+    },
+    "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\test.pdf": {
+      "chunk_overlap": 250,
+      "chunk_size": 1200,
+      "collection_name": "Personal",
+      "embedding_model": "nomic-embed-text",
+      "modified_time": 1781282069.9753952,
+      "size_bytes": 494737,
+      "source_path": "C:\\Users\\Faculty\\Downloads\\rag_project\\test_docs\\test.pdf"
+    }
+  }
+}
